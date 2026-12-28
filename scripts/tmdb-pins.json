@@ -1,0 +1,1243 @@
+{
+  "(500) Days of Summer (2009)": {
+    "tmdb": "movie:19913",
+    "genre": "Comedy"
+  },
+  "10 Things I Hate About You (1999)": {
+    "tmdb": "movie:4951",
+    "genre": "Comedy"
+  },
+  "12 Angry Men (1957)": {
+    "tmdb": "movie:389",
+    "genre": "Drama"
+  },
+  "13 Going on 30 (2004)": {
+    "tmdb": "movie:10096",
+    "genre": "Comedy"
+  },
+  "A Quiet Place (2018)": {
+    "tmdb": "movie:447332",
+    "genre": "Horror"
+  },
+  "A Quiet Place Part II (2020)": {
+    "tmdb": "movie:520763",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "A Real Pain (2024)": {
+    "tmdb": "movie:1013850",
+    "genre": "Comedy"
+  },
+  "A Star Is Born (2018)": {
+    "tmdb": "movie:332562",
+    "genre": "Drama"
+  },
+  "Adolescence (2025)": {
+    "tmdb": "tv:249042",
+    "genre": "Drama"
+  },
+  "Aladdin (1992)": {
+    "tmdb": "movie:812",
+    "genre": "Animation"
+  },
+  "Always Be My Maybe (2019)": {
+    "tmdb": "movie:513576",
+    "genre": "Romance"
+  },
+  "Amadeus (1984)": {
+    "tmdb": "movie:279",
+    "genre": "Drama"
+  },
+  "American Psycho (2000)": {
+    "tmdb": "movie:1359",
+    "genre": "Thriller & Crime"
+  },
+  "Anora (2024)": {
+    "tmdb": "movie:1064213",
+    "genre": "Drama"
+  },
+  "Ant-Man (2015)": {
+    "tmdb": "movie:102899",
+    "genre": "Superhero"
+  },
+  "Ant-Man and the Wasp (2018)": {
+    "tmdb": "movie:363088",
+    "genre": "Superhero"
+  },
+  "Arrival (2016)": {
+    "tmdb": "movie:329865",
+    "genre": "Drama"
+  },
+  "Avatar (2009)": {
+    "tmdb": "movie:19995",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Avengers: Age of Ultron (2015)": {
+    "tmdb": "movie:99861",
+    "genre": "Superhero"
+  },
+  "Avengers: Endgame (2019)": {
+    "tmdb": "movie:299534",
+    "genre": "Superhero"
+  },
+  "Avengers: Infinity War (2018)": {
+    "tmdb": "movie:299536",
+    "genre": "Superhero"
+  },
+  "Awakenings (1990)": {
+    "tmdb": "movie:11005",
+    "genre": "Drama"
+  },
+  "Baby Driver (2017)": {
+    "tmdb": "movie:339403",
+    "genre": "Action & Adventure"
+  },
+  "Bambi (1942)": {
+    "tmdb": "movie:3170",
+    "genre": "Animation"
+  },
+  "Barbie as The Princess & the Pauper (2004)": {
+    "tmdb": "movie:15165",
+    "genre": "Animation"
+  },
+  "Beautiful Boy (2018)": {
+    "tmdb": "movie:451915",
+    "genre": "Drama"
+  },
+  "Beauty and the Beast (1991)": {
+    "tmdb": "movie:10020",
+    "genre": "Animation"
+  },
+  "Beetlejuice (1988)": {
+    "tmdb": "movie:4011",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Bend It Like Beckham (2002)": {
+    "tmdb": "movie:455",
+    "genre": "Comedy"
+  },
+  "Beneath the Planet of the Apes (1970)": {
+    "tmdb": "movie:1685",
+    "genre": "Action & Adventure"
+  },
+  "Big Hero 6 (2014)": {
+    "tmdb": "movie:177572",
+    "genre": "Animation"
+  },
+  "Bird Box (2018)": {
+    "tmdb": "movie:405774",
+    "genre": "Horror"
+  },
+  "Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn) (2020)": {
+    "tmdb": "movie:495764",
+    "genre": "Superhero"
+  },
+  "Black Panther (2018)": {
+    "tmdb": "movie:284054",
+    "genre": "Superhero"
+  },
+  "Black Swan (2010)": {
+    "tmdb": "movie:44214",
+    "genre": "Drama"
+  },
+  "Black Widow (2021)": {
+    "tmdb": "movie:497698",
+    "genre": "Superhero"
+  },
+  "Bottoms (2023)": {
+    "tmdb": "movie:814776",
+    "genre": "Comedy"
+  },
+  "Brave (2012)": {
+    "tmdb": "movie:62177",
+    "genre": "Animation"
+  },
+  "Bridge to Terabithia (2007)": {
+    "tmdb": "movie:1265",
+    "genre": "Action & Adventure"
+  },
+  "Bring It On (2000)": {
+    "tmdb": "movie:1588",
+    "genre": "Comedy"
+  },
+  "Buffaloed (2019)": {
+    "tmdb": "movie:547012",
+    "genre": "Comedy"
+  },
+  "Bullet Train (2022)": {
+    "tmdb": "movie:718930",
+    "genre": "Action & Adventure"
+  },
+  "Captain America: Civil War (2016)": {
+    "tmdb": "movie:271110",
+    "genre": "Superhero"
+  },
+  "Captain America: The First Avenger (2011)": {
+    "tmdb": "movie:1771",
+    "genre": "Superhero"
+  },
+  "Captain America: The Winter Soldier (2014)": {
+    "tmdb": "movie:100402",
+    "genre": "Superhero"
+  },
+  "Captain Marvel (2019)": {
+    "tmdb": "movie:299537",
+    "genre": "Superhero"
+  },
+  "Cars (2006)": {
+    "tmdb": "movie:920",
+    "genre": "Animation"
+  },
+  "Catch Me If You Can (2002)": {
+    "tmdb": "movie:640",
+    "genre": "Drama"
+  },
+  "Challengers (2024)": {
+    "tmdb": "movie:937287",
+    "genre": "Drama"
+  },
+  "Chef (2014)": {
+    "tmdb": "movie:212778",
+    "genre": "Comedy"
+  },
+  "Chicago (2002)": {
+    "tmdb": "movie:1574",
+    "genre": "Musical"
+  },
+  "Cinderella (1950)": {
+    "tmdb": "movie:11224",
+    "genre": "Animation"
+  },
+  "Cinderella II: Dreams Come True (2002)": {
+    "tmdb": "movie:14128",
+    "genre": "Animation"
+  },
+  "Cinderella III: A Twist in Time (2007)": {
+    "tmdb": "movie:16119",
+    "genre": "Animation"
+  },
+  "Clueless (1995)": {
+    "tmdb": "movie:9603",
+    "genre": "Comedy"
+  },
+  "Coraline (2009)": {
+    "tmdb": "movie:14836",
+    "genre": "Animation"
+  },
+  "Crazy Rich Asians (2018)": {
+    "tmdb": "movie:455207",
+    "genre": "Comedy"
+  },
+  "Cruella (2021)": {
+    "tmdb": "movie:337404",
+    "genre": "Comedy"
+  },
+  "Dawn of the Planet of the Apes (2014)": {
+    "tmdb": "movie:119450",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Dead Poets Society (1989)": {
+    "tmdb": "movie:207",
+    "genre": "Drama"
+  },
+  "Deadpool (2016)": {
+    "tmdb": "movie:293660",
+    "genre": "Superhero"
+  },
+  "Deadpool & Wolverine (2024)": {
+    "tmdb": "movie:533535",
+    "genre": "Superhero"
+  },
+  "Deadpool 2 (2018)": {
+    "tmdb": "movie:383498",
+    "genre": "Superhero"
+  },
+  "Die Hard (1988)": {
+    "tmdb": "movie:562",
+    "genre": "Action & Adventure"
+  },
+  "Divergent (2014)": {
+    "tmdb": "movie:157350",
+    "genre": "Action & Adventure"
+  },
+  "Do Revenge (2022)": {
+    "tmdb": "movie:762968",
+    "genre": "Comedy"
+  },
+  "Doctor Strange (2016)": {
+    "tmdb": "movie:284052",
+    "genre": "Superhero"
+  },
+  "Doctor Strange in the Multiverse of Madness (2022)": {
+    "tmdb": "movie:453395",
+    "genre": "Superhero"
+  },
+  "Don't Look Up (2021)": {
+    "tmdb": "movie:646380",
+    "genre": "Comedy"
+  },
+  "Don't Worry Darling (2022)": {
+    "tmdb": "movie:619730",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Dumbo (1941)": {
+    "tmdb": "movie:11360",
+    "genre": "Animation"
+  },
+  "Dune (2021)": {
+    "tmdb": "movie:438631",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Dune: Part Three (2026)": {
+    "tmdb": "movie:1170608",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Dune: Part Two (2024)": {
+    "tmdb": "movie:693134",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Dunkirk (2017)": {
+    "tmdb": "movie:374720",
+    "genre": "Action & Adventure"
+  },
+  "Easy A (2010)": {
+    "tmdb": "movie:37735",
+    "genre": "Comedy"
+  },
+  "Election (1999)": {
+    "tmdb": "movie:9451",
+    "genre": "Comedy"
+  },
+  "Elf (2003)": {
+    "tmdb": "movie:10719",
+    "genre": "Comedy"
+  },
+  "Ella Enchanted (2004)": {
+    "tmdb": "movie:14442",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Encanto (2021)": {
+    "tmdb": "movie:568124",
+    "genre": "Animation"
+  },
+  "Enchanted (2007)": {
+    "tmdb": "movie:4523",
+    "genre": "Musical"
+  },
+  "Escape from the Planet of the Apes (1971)": {
+    "tmdb": "movie:1687",
+    "genre": "Action & Adventure"
+  },
+  "Eternal Sunshine of the Spotless Mind (2004)": {
+    "tmdb": "movie:38",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Eternals (2021)": {
+    "tmdb": "movie:524434",
+    "genre": "Superhero"
+  },
+  "Everything Everywhere All at Once (2022)": {
+    "tmdb": "movie:545611",
+    "genre": "Action & Adventure"
+  },
+  "Fantasia (1940)": {
+    "tmdb": "movie:756",
+    "genre": "Animation"
+  },
+  "Fantasia 2000 (1999)": {
+    "tmdb": "movie:49948",
+    "genre": "Animation"
+  },
+  "Finding Dory (2016)": {
+    "tmdb": "movie:127380",
+    "genre": "Animation"
+  },
+  "Finding Nemo (2003)": {
+    "tmdb": "movie:12",
+    "genre": "Animation"
+  },
+  "Forrest Gump (1994)": {
+    "tmdb": "movie:13",
+    "genre": "Comedy"
+  },
+  "Free Guy (2021)": {
+    "tmdb": "movie:550988",
+    "genre": "Comedy"
+  },
+  "Free Solo (2018)": {
+    "tmdb": "movie:515042",
+    "genre": "Documentary"
+  },
+  "Frozen (2013)": {
+    "tmdb": "movie:109445",
+    "genre": "Animation"
+  },
+  "Frozen II (2019)": {
+    "tmdb": "movie:330457",
+    "genre": "Animation"
+  },
+  "Get Out (2017)": {
+    "tmdb": "movie:419430",
+    "genre": "Thriller & Crime"
+  },
+  "Gifted (2017)": {
+    "tmdb": "movie:400928",
+    "genre": "Drama"
+  },
+  "Gladiator II (2024)": {
+    "tmdb": "movie:558449",
+    "genre": "Action & Adventure"
+  },
+  "Good Will Hunting (1997)": {
+    "tmdb": "movie:489",
+    "genre": "Drama"
+  },
+  "Grease (1978)": {
+    "tmdb": "movie:621",
+    "genre": "Musical"
+  },
+  "Guardians of the Galaxy (2014)": {
+    "tmdb": "movie:118340",
+    "genre": "Superhero"
+  },
+  "Guardians of the Galaxy Vol. 2 (2017)": {
+    "tmdb": "movie:283995",
+    "genre": "Superhero"
+  },
+  "Guardians of the Galaxy Vol. 3 (2023)": {
+    "tmdb": "movie:447365",
+    "genre": "Superhero"
+  },
+  "Happy Death Day (2017)": {
+    "tmdb": "movie:440021",
+    "genre": "Comedy"
+  },
+  "Happy Gilmore (1996)": {
+    "tmdb": "movie:9614",
+    "genre": "Comedy"
+  },
+  "Happy Gilmore 2 (2025)": {
+    "tmdb": "movie:1263256",
+    "genre": "Comedy"
+  },
+  "Harry Potter and the Chamber of Secrets (2002)": {
+    "tmdb": "movie:672",
+    "genre": "Action & Adventure"
+  },
+  "Harry Potter and the Deathly Hallows: Part 1 (2010)": {
+    "tmdb": "movie:12444",
+    "genre": "Action & Adventure"
+  },
+  "Harry Potter and the Deathly Hallows: Part 2 (2011)": {
+    "tmdb": "movie:12445",
+    "genre": "Action & Adventure"
+  },
+  "Harry Potter and the Goblet of Fire (2005)": {
+    "tmdb": "movie:674",
+    "genre": "Action & Adventure"
+  },
+  "Harry Potter and the Half-Blood Prince (2009)": {
+    "tmdb": "movie:767",
+    "genre": "Action & Adventure"
+  },
+  "Harry Potter and the Order of the Phoenix (2007)": {
+    "tmdb": "movie:675",
+    "genre": "Action & Adventure"
+  },
+  "Harry Potter and the Philosopher's Stone (2001)": {
+    "tmdb": "movie:671",
+    "genre": "Action & Adventure"
+  },
+  "Harry Potter and the Prisoner of Azkaban (2004)": {
+    "tmdb": "movie:673",
+    "genre": "Action & Adventure"
+  },
+  "Heathers (1989)": {
+    "tmdb": "movie:2640",
+    "genre": "Comedy"
+  },
+  "Her (2013)": {
+    "tmdb": "movie:152601",
+    "genre": "Romance"
+  },
+  "Hercules (1997)": {
+    "tmdb": "movie:11970",
+    "genre": "Animation"
+  },
+  "High School Musical (2006)": {
+    "tmdb": "movie:10947",
+    "genre": "Musical"
+  },
+  "Home Alone (1990)": {
+    "tmdb": "movie:771",
+    "genre": "Comedy"
+  },
+  "How to Train Your Dragon (2010)": {
+    "tmdb": "movie:10191",
+    "genre": "Animation"
+  },
+  "Incredibles 2 (2018)": {
+    "tmdb": "movie:260513",
+    "genre": "Animation"
+  },
+  "Indiana Jones and the Kingdom of the Crystal Skull (2008)": {
+    "tmdb": "movie:217",
+    "genre": "Action & Adventure"
+  },
+  "Indiana Jones and the Last Crusade (1989)": {
+    "tmdb": "movie:89",
+    "genre": "Action & Adventure"
+  },
+  "Indiana Jones and the Temple of Doom (1984)": {
+    "tmdb": "movie:87",
+    "genre": "Action & Adventure"
+  },
+  "Inside Out (2015)": {
+    "tmdb": "movie:150540",
+    "genre": "Animation"
+  },
+  "Inside Out 2 (2024)": {
+    "tmdb": "movie:1022789",
+    "genre": "Animation"
+  },
+  "Insurgent (2015)": {
+    "tmdb": "movie:262500",
+    "genre": "Action & Adventure"
+  },
+  "Interstellar (2014)": {
+    "tmdb": "movie:157336",
+    "genre": "Action & Adventure"
+  },
+  "Iron Man (2008)": {
+    "tmdb": "movie:1726",
+    "genre": "Superhero"
+  },
+  "Iron Man 2 (2010)": {
+    "tmdb": "movie:10138",
+    "genre": "Superhero"
+  },
+  "Iron Man 3 (2013)": {
+    "tmdb": "movie:68721",
+    "genre": "Superhero"
+  },
+  "It Ends with Us (2024)": {
+    "tmdb": "movie:1079091",
+    "genre": "Drama"
+  },
+  "It Was Just an Accident (2025)": {
+    "tmdb": "movie:1456349",
+    "genre": "Thriller & Crime"
+  },
+  "It's a Boy Girl Thing (2006)": {
+    "tmdb": "movie:37725",
+    "genre": "Comedy"
+  },
+  "Jennifer's Body (2009)": {
+    "tmdb": "movie:19994",
+    "genre": "Horror"
+  },
+  "Jerry Maguire (1996)": {
+    "tmdb": "movie:9390",
+    "genre": "Comedy"
+  },
+  "John Mulaney: New in Town (2012)": {
+    "tmdb": "movie:86705",
+    "genre": "Comedy"
+  },
+  "John Tucker Must Die (2006)": {
+    "tmdb": "movie:9293",
+    "genre": "Comedy"
+  },
+  "John Wick (2014)": {
+    "tmdb": "movie:245891",
+    "genre": "Action & Adventure"
+  },
+  "John Wick: Chapter 2 (2017)": {
+    "tmdb": "movie:324552",
+    "genre": "Action & Adventure"
+  },
+  "John Wick: Chapter 3 – Parabellum (2019)": {
+    "tmdb": "movie:458156",
+    "genre": "Action & Adventure"
+  },
+  "John Wick: Chapter 4 (2023)": {
+    "tmdb": "movie:603692",
+    "genre": "Action & Adventure"
+  },
+  "Juno (2007)": {
+    "tmdb": "movie:7326",
+    "genre": "Comedy"
+  },
+  "KPop Demon Hunters (2025)": {
+    "tmdb": "movie:803796",
+    "genre": "Animation"
+  },
+  "Kingdom of the Planet of the Apes (2024)": {
+    "tmdb": "movie:653346",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Kingsman: The Secret Service (2014)": {
+    "tmdb": "movie:207703",
+    "genre": "Thriller & Crime"
+  },
+  "Kung Fu Panda (2008)": {
+    "tmdb": "movie:9502",
+    "genre": "Animation"
+  },
+  "La La Land (2016)": {
+    "tmdb": "movie:313369",
+    "genre": "Musical"
+  },
+  "Lady Bird (2017)": {
+    "tmdb": "movie:391713",
+    "genre": "Drama"
+  },
+  "Legally Blonde (2001)": {
+    "tmdb": "movie:8835",
+    "genre": "Comedy"
+  },
+  "Lemony Snicket's A Series of Unfortunate Events (2004)": {
+    "tmdb": "movie:11774",
+    "genre": "Action & Adventure"
+  },
+  "Lilo & Stitch (2002)": {
+    "tmdb": "movie:11544",
+    "genre": "Animation"
+  },
+  "Lion (2016)": {
+    "tmdb": "movie:334543",
+    "genre": "Drama"
+  },
+  "Little Women (2019)": {
+    "tmdb": "movie:331482",
+    "genre": "Drama"
+  },
+  "Logan (2017)": {
+    "tmdb": "movie:263115",
+    "genre": "Superhero"
+  },
+  "Lost in Translation (2003)": {
+    "tmdb": "movie:153",
+    "genre": "Drama"
+  },
+  "Love, Rosie (2014)": {
+    "tmdb": "movie:200727",
+    "genre": "Romance"
+  },
+  "Maid (2021)": {
+    "tmdb": "tv:111141",
+    "genre": "Drama"
+  },
+  "Matilda (1996)": {
+    "tmdb": "movie:10830",
+    "genre": "Comedy"
+  },
+  "Maze Runner: The Death Cure (2018)": {
+    "tmdb": "movie:336843",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Maze Runner: The Scorch Trials (2015)": {
+    "tmdb": "movie:294254",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Me Before You (2016)": {
+    "tmdb": "movie:296096",
+    "genre": "Drama"
+  },
+  "Mean Girls (2004)": {
+    "tmdb": "movie:10625",
+    "genre": "Drama"
+  },
+  "Midsommar (2019)": {
+    "tmdb": "movie:530385",
+    "genre": "Horror"
+  },
+  "Minari (2020)": {
+    "tmdb": "movie:615643",
+    "genre": "Drama"
+  },
+  "Mission: Impossible – Dead Reckoning (2023)": {
+    "tmdb": "movie:575264",
+    "genre": "Action & Adventure"
+  },
+  "Mission: Impossible – Fallout (2018)": {
+    "tmdb": "movie:353081",
+    "genre": "Action & Adventure"
+  },
+  "Moana (2016)": {
+    "tmdb": "movie:277834",
+    "genre": "Animation"
+  },
+  "Monsters, Inc. (2001)": {
+    "tmdb": "movie:585",
+    "genre": "Animation"
+  },
+  "Mr. & Mrs. Smith (2005)": {
+    "tmdb": "movie:787",
+    "genre": "Action & Adventure"
+  },
+  "Mulan (1998)": {
+    "tmdb": "movie:10674",
+    "genre": "Animation"
+  },
+  "No Other Choice (2025)": {
+    "tmdb": "movie:639988",
+    "genre": "Comedy"
+  },
+  "Nope (2022)": {
+    "tmdb": "movie:762504",
+    "genre": "Horror"
+  },
+  "Normal People (2020)": {
+    "tmdb": "tv:89905",
+    "genre": "Drama"
+  },
+  "Notting Hill (1999)": {
+    "tmdb": "movie:509",
+    "genre": "Romance"
+  },
+  "Obi-Wan Kenobi (2022)": {
+    "tmdb": "tv:92830",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Obsession (2025)": {
+    "tmdb": "movie:1339713",
+    "genre": "Horror"
+  },
+  "Ocean's Eight (2018)": {
+    "tmdb": "movie:402900",
+    "genre": "Thriller & Crime"
+  },
+  "Oppenheimer (2023)": {
+    "tmdb": "movie:872585",
+    "genre": "Drama"
+  },
+  "Paddington (2014)": {
+    "tmdb": "movie:116149",
+    "genre": "Comedy"
+  },
+  "Parasite (2019)": {
+    "tmdb": "movie:496243",
+    "genre": "Comedy"
+  },
+  "Past Lives (2023)": {
+    "tmdb": "movie:666277",
+    "genre": "Drama"
+  },
+  "Penelope (2006)": {
+    "tmdb": "movie:7985",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "People We Meet on Vacation (2026)": {
+    "tmdb": "movie:1034716",
+    "genre": "Comedy"
+  },
+  "Percy Jackson & the Olympians: The Lightning Thief (2010)": {
+    "tmdb": "movie:32657",
+    "genre": "Action & Adventure"
+  },
+  "Percy Jackson: Sea of Monsters (2013)": {
+    "tmdb": "movie:76285",
+    "genre": "Action & Adventure"
+  },
+  "Perfectly a Strangeness (2024)": {
+    "tmdb": "movie:1278954",
+    "genre": "Documentary"
+  },
+  "Pitch Perfect (2012)": {
+    "tmdb": "movie:114150",
+    "genre": "Comedy"
+  },
+  "Pitch Perfect 2 (2015)": {
+    "tmdb": "movie:254470",
+    "genre": "Comedy"
+  },
+  "Planet of the Apes (1968)": {
+    "tmdb": "movie:871",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Planet of the Apes (2001)": {
+    "tmdb": "movie:869",
+    "genre": "Thriller & Crime"
+  },
+  "Pocahontas (1995)": {
+    "tmdb": "movie:10530",
+    "genre": "Animation"
+  },
+  "Poor Things (2023)": {
+    "tmdb": "movie:792307",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Primetime (2026)": {
+    "tmdb": "movie:1375441",
+    "genre": "Thriller & Crime"
+  },
+  "Project Hail Mary (2026)": {
+    "tmdb": "movie:687163",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Pulp Fiction (1994)": {
+    "tmdb": "movie:680",
+    "genre": "Thriller & Crime"
+  },
+  "Raiders of the Lost Ark (1981)": {
+    "tmdb": "movie:85",
+    "genre": "Action & Adventure"
+  },
+  "Ralph Breaks the Internet (2018)": {
+    "tmdb": "movie:404368",
+    "genre": "Animation"
+  },
+  "Ratatouille (2007)": {
+    "tmdb": "movie:2062",
+    "genre": "Animation"
+  },
+  "Ready or Not (2019)": {
+    "tmdb": "movie:567609",
+    "genre": "Horror"
+  },
+  "Ready or Not 2: Here I Come (2026)": {
+    "tmdb": "movie:1266127",
+    "genre": "Horror"
+  },
+  "Red Eye (2005)": {
+    "tmdb": "movie:11460",
+    "genre": "Thriller & Crime"
+  },
+  "Red Notice (2021)": {
+    "tmdb": "movie:512195",
+    "genre": "Action & Adventure"
+  },
+  "Requiem for a Dream (2000)": {
+    "tmdb": "movie:641",
+    "genre": "Drama"
+  },
+  "Return of the Jedi (1983)": {
+    "tmdb": "movie:1892",
+    "genre": "Action & Adventure"
+  },
+  "Rise of the Planet of the Apes (2011)": {
+    "tmdb": "movie:61791",
+    "genre": "Thriller & Crime"
+  },
+  "Rogue One: A Star Wars Story (2016)": {
+    "tmdb": "movie:330459",
+    "genre": "Action & Adventure"
+  },
+  "Romeo + Juliet (1996)": {
+    "tmdb": "movie:454",
+    "genre": "Drama"
+  },
+  "Scott Pilgrim vs. the World (2010)": {
+    "tmdb": "movie:22538",
+    "genre": "Action & Adventure"
+  },
+  "Shang-Chi and the Legend of the Ten Rings (2021)": {
+    "tmdb": "movie:566525",
+    "genre": "Superhero"
+  },
+  "Shrek (2001)": {
+    "tmdb": "movie:808",
+    "genre": "Animation"
+  },
+  "Sleeping Beauty (1959)": {
+    "tmdb": "movie:10882",
+    "genre": "Animation"
+  },
+  "Snow White and the Seven Dwarfs (1937)": {
+    "tmdb": "movie:408",
+    "genre": "Animation"
+  },
+  "Solo: A Star Wars Story (2018)": {
+    "tmdb": "movie:348350",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Spider-Man 2 (2004)": {
+    "tmdb": "movie:558",
+    "genre": "Superhero"
+  },
+  "Spider-Man 3 (2007)": {
+    "tmdb": "movie:559",
+    "genre": "Superhero"
+  },
+  "Spider-Man: Across the Spider-Verse (2023)": {
+    "tmdb": "movie:569094",
+    "genre": "Animation"
+  },
+  "Spider-Man: Brand New Day (2026)": {
+    "tmdb": "movie:969681",
+    "genre": "Superhero"
+  },
+  "Spider-Man: Far From Home (2019)": {
+    "tmdb": "movie:429617",
+    "genre": "Superhero"
+  },
+  "Spider-Man: Homecoming (2017)": {
+    "tmdb": "movie:315635",
+    "genre": "Superhero"
+  },
+  "Spider-Man: Into the Spider-Verse (2018)": {
+    "tmdb": "movie:324857",
+    "genre": "Animation"
+  },
+  "Spider-Man: No Way Home (2021)": {
+    "tmdb": "movie:634649",
+    "genre": "Superhero"
+  },
+  "Split (2016)": {
+    "tmdb": "movie:358364",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Spy (2015)": {
+    "tmdb": "movie:238713",
+    "genre": "Action & Adventure"
+  },
+  "Star Wars (1977)": {
+    "tmdb": "movie:11",
+    "genre": "Action & Adventure"
+  },
+  "Star Wars: Episode I – The Phantom Menace (1999)": {
+    "tmdb": "movie:1893",
+    "genre": "Action & Adventure"
+  },
+  "Star Wars: Episode III – Revenge of the Sith (2005)": {
+    "tmdb": "movie:1895",
+    "genre": "Action & Adventure"
+  },
+  "Star Wars: The Last Jedi (2017)": {
+    "tmdb": "movie:181808",
+    "genre": "Action & Adventure"
+  },
+  "Star Wars: The Rise of Skywalker (2019)": {
+    "tmdb": "movie:181812",
+    "genre": "Action & Adventure"
+  },
+  "Stranger Things 5: The Finale (2025)": {
+    "tmdb": "tv:66732",
+    "genre": "Action & Adventure"
+  },
+  "Suicide Squad (2016)": {
+    "tmdb": "movie:297761",
+    "genre": "Superhero"
+  },
+  "Superbad (2007)": {
+    "tmdb": "movie:8363",
+    "genre": "Comedy"
+  },
+  "Superman (2025)": {
+    "tmdb": "movie:1061474",
+    "genre": "Superhero"
+  },
+  "Tangled (2010)": {
+    "tmdb": "movie:38757",
+    "genre": "Animation"
+  },
+  "Ted (2012)": {
+    "tmdb": "movie:72105",
+    "genre": "Comedy"
+  },
+  "Teen Beach Movie (2013)": {
+    "tmdb": "movie:177888",
+    "genre": "Musical"
+  },
+  "The Adam Project (2022)": {
+    "tmdb": "movie:696806",
+    "genre": "Action & Adventure"
+  },
+  "The Amazing Spider-Man (2012)": {
+    "tmdb": "movie:1930",
+    "genre": "Superhero"
+  },
+  "The Avengers (2012)": {
+    "tmdb": "movie:24428",
+    "genre": "Superhero"
+  },
+  "The Dark Knight (2008)": {
+    "tmdb": "movie:155",
+    "genre": "Superhero"
+  },
+  "The Devil Wears Prada (2006)": {
+    "tmdb": "movie:350",
+    "genre": "Drama"
+  },
+  "The Drama (2026)": {
+    "tmdb": "movie:1325734",
+    "genre": "Romance"
+  },
+  "The Edge of Seventeen (2016)": {
+    "tmdb": "movie:376660",
+    "genre": "Comedy"
+  },
+  "The Empire Strikes Back (1980)": {
+    "tmdb": "movie:1891",
+    "genre": "Action & Adventure"
+  },
+  "The Godfather (1972)": {
+    "tmdb": "movie:238",
+    "genre": "Drama"
+  },
+  "The Guardians of the Galaxy Holiday Special (2022)": {
+    "tmdb": "movie:774752",
+    "genre": "Superhero"
+  },
+  "The Hitman's Bodyguard (2017)": {
+    "tmdb": "movie:390043",
+    "genre": "Action & Adventure"
+  },
+  "The Hunger Games (2012)": {
+    "tmdb": "movie:70160",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "The Hunger Games: Catching Fire (2013)": {
+    "tmdb": "movie:101299",
+    "genre": "Action & Adventure"
+  },
+  "The Hunger Games: Mockingjay – Part 1 (2014)": {
+    "tmdb": "movie:131631",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "The Hunger Games: Mockingjay – Part 2 (2015)": {
+    "tmdb": "movie:131634",
+    "genre": "Action & Adventure"
+  },
+  "The Hunger Games: Sunrise on the Reaping (2026)": {
+    "tmdb": "movie:1300968",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "The Incredibles (2004)": {
+    "tmdb": "movie:9806",
+    "genre": "Animation"
+  },
+  "The Invention of Lying (2009)": {
+    "tmdb": "movie:23082",
+    "genre": "Comedy"
+  },
+  "The Karate Kid (1984)": {
+    "tmdb": "movie:1885",
+    "genre": "Drama"
+  },
+  "The Kissing Booth (2018)": {
+    "tmdb": "movie:454983",
+    "genre": "Romance"
+  },
+  "The Lego Batman Movie (2017)": {
+    "tmdb": "movie:324849",
+    "genre": "Animation"
+  },
+  "The Lego Movie (2014)": {
+    "tmdb": "movie:137106",
+    "genre": "Animation"
+  },
+  "The Lion King (1994)": {
+    "tmdb": "movie:8587",
+    "genre": "Animation"
+  },
+  "The Little Mermaid (1989)": {
+    "tmdb": "movie:10144",
+    "genre": "Animation"
+  },
+  "The Love Hypothesis (2026)": {
+    "tmdb": "movie:1032863",
+    "genre": "Romance"
+  },
+  "The Martian (2015)": {
+    "tmdb": "movie:286217",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "The Matrix (1999)": {
+    "tmdb": "movie:603",
+    "genre": "Action & Adventure"
+  },
+  "The Menu (2022)": {
+    "tmdb": "movie:593643",
+    "genre": "Comedy"
+  },
+  "The Muppets (2011)": {
+    "tmdb": "movie:64328",
+    "genre": "Musical"
+  },
+  "The Notebook (2004)": {
+    "tmdb": "movie:11036",
+    "genre": "Romance"
+  },
+  "The Odyssey (2026)": {
+    "tmdb": "movie:1368337",
+    "genre": "Action & Adventure"
+  },
+  "The Parent Trap (1998)": {
+    "tmdb": "movie:9820",
+    "genre": "Comedy"
+  },
+  "The Perks of Being a Wallflower (2012)": {
+    "tmdb": "movie:84892",
+    "genre": "Drama"
+  },
+  "The Princess Bride (1987)": {
+    "tmdb": "movie:2493",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "The Princess Diaries (2001)": {
+    "tmdb": "movie:9880",
+    "genre": "Comedy"
+  },
+  "The Princess Diaries 2: Royal Engagement (2004)": {
+    "tmdb": "movie:11130",
+    "genre": "Comedy"
+  },
+  "The Princess and the Frog (2009)": {
+    "tmdb": "movie:10198",
+    "genre": "Animation"
+  },
+  "The Proposal (2009)": {
+    "tmdb": "movie:18240",
+    "genre": "Comedy"
+  },
+  "The Queen's Gambit (2020)": {
+    "tmdb": "tv:87739",
+    "genre": "Drama"
+  },
+  "The Shawshank Redemption (1994)": {
+    "tmdb": "movie:278",
+    "genre": "Drama"
+  },
+  "The Smurfs 2 (2013)": {
+    "tmdb": "movie:77931",
+    "genre": "Animation"
+  },
+  "The Social Network (2010)": {
+    "tmdb": "movie:37799",
+    "genre": "Drama"
+  },
+  "The Sound of Music (1965)": {
+    "tmdb": "movie:15121",
+    "genre": "Musical"
+  },
+  "The Substance (2024)": {
+    "tmdb": "movie:933260",
+    "genre": "Horror"
+  },
+  "The Truman Show (1998)": {
+    "tmdb": "movie:37165",
+    "genre": "Comedy"
+  },
+  "The Wolf of Wall Street (2013)": {
+    "tmdb": "movie:106646",
+    "genre": "Thriller & Crime"
+  },
+  "Thor (2011)": {
+    "tmdb": "movie:10195",
+    "genre": "Superhero"
+  },
+  "Thor: Ragnarok (2017)": {
+    "tmdb": "movie:284053",
+    "genre": "Superhero"
+  },
+  "Thor: The Dark World (2013)": {
+    "tmdb": "movie:76338",
+    "genre": "Superhero"
+  },
+  "Titanic (1997)": {
+    "tmdb": "movie:597",
+    "genre": "Drama"
+  },
+  "To All the Boys I've Loved Before (2018)": {
+    "tmdb": "movie:466282",
+    "genre": "Comedy"
+  },
+  "To All the Boys: Always and Forever (2021)": {
+    "tmdb": "movie:614409",
+    "genre": "Romance"
+  },
+  "To All the Boys: P.S. I Still Love You (2020)": {
+    "tmdb": "movie:565426",
+    "genre": "Romance"
+  },
+  "Top Gun: Maverick (2022)": {
+    "tmdb": "movie:361743",
+    "genre": "Action & Adventure"
+  },
+  "Train to Busan (2016)": {
+    "tmdb": "movie:396535",
+    "genre": "Action & Adventure"
+  },
+  "Turning Red (2022)": {
+    "tmdb": "movie:508947",
+    "genre": "Animation"
+  },
+  "Twilight (2008)": {
+    "tmdb": "movie:8966",
+    "genre": "Sci-Fi & Fantasy"
+  },
+  "Twisters (2024)": {
+    "tmdb": "movie:718821",
+    "genre": "Action & Adventure"
+  },
+  "Up (2009)": {
+    "tmdb": "movie:14160",
+    "genre": "Animation"
+  },
+  "Us (2019)": {
+    "tmdb": "movie:458723",
+    "genre": "Horror"
+  },
+  "Venom: Let There Be Carnage (2021)": {
+    "tmdb": "movie:580489",
+    "genre": "Superhero",
+    "note": "Marvel character; was Sci-Fi & Fantasy, which broke the Superhero rule"
+  },
+  "WandaVision (2021)": {
+    "tmdb": "tv:85271",
+    "genre": "Superhero"
+  },
+  "War for the Planet of the Apes (2017)": {
+    "tmdb": "movie:281338",
+    "genre": "Drama"
+  },
+  "Whiplash (2014)": {
+    "tmdb": "movie:244786",
+    "genre": "Drama"
+  },
+  "White Chicks (2004)": {
+    "tmdb": "movie:12153",
+    "genre": "Comedy"
+  },
+  "Wicked (2024)": {
+    "tmdb": "movie:402431",
+    "genre": "Musical"
+  },
+  "Wild Child (2008)": {
+    "tmdb": "movie:13971",
+    "genre": "Comedy"
+  },
+  "Wolfs (2024)": {
+    "tmdb": "movie:877817",
+    "genre": "Thriller & Crime"
+  },
+  "Wonder (2017)": {
+    "tmdb": "movie:406997",
+    "genre": "Drama"
+  },
+  "Wonder Woman (2017)": {
+    "tmdb": "movie:297762",
+    "genre": "Superhero"
+  },
+  "Wreck-It Ralph (2012)": {
+    "tmdb": "movie:82690",
+    "genre": "Animation"
+  },
+  "X-Men Origins: Wolverine (2009)": {
+    "tmdb": "movie:2080",
+    "genre": "Superhero"
+  },
+  "You Can See Everything (2026)": {
+    "tmdb": "movie:1765072",
+    "genre": "Documentary"
+  },
+  "Zootopia (2016)": {
+    "tmdb": "movie:269149",
+    "genre": "Animation"
+  },
+  "Zootopia 2 (2025)": {
+    "tmdb": "movie:1084242",
+    "genre": "Animation"
+  }
+}
