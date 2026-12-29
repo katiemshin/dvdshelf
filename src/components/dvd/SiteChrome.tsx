@@ -39,7 +39,7 @@ export function SiteFooter() {
       data-testid="tmdb-attribution"
     >
       <a href="https://www.themoviedb.org/" target="_blank" rel="noreferrer" aria-label="TMDB">
-        <img src="/tmdb-logo.svg" alt="TMDB logo" className="h-4" />
+        <img src={`${import.meta.env.BASE_URL}tmdb-logo.svg`} alt="TMDB logo" className="h-4" />
       </a>
       <p>
         This product uses the TMDB API but is not endorsed or certified by TMDB. Posters and metadata from{" "}

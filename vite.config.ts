@@ -1,16 +1,24 @@
 import path from "node:path";
-import { defineConfig, loadEnv, type UserConfig } from "vite";
+import { defineConfig, loadEnv, type PluginOption, type UserConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
-import { logApi } from "./scripts/log-api.ts";
 
 // https://vite.dev/config/
-export default defineConfig(({ mode }) => {
-  // Load .env without a prefix filter, but only into this Node process: the key goes to the dev
-  // server's log API and never into client code (Vite only exposes VITE_* variables to the page).
-  const env = loadEnv(mode, __dirname, "");
+export default defineConfig(async ({ command, mode }) => {
+  const plugins: PluginOption[] = [react(), tailwindcss()];
+  if (command === "serve") {
+    // The log API (TMDB + poster sampling with sharp) only exists under `yarn dev`, so builds,
+    // including the GitHub Pages one, never load it.
+    const { logApi } = await import("./scripts/log-api.ts");
+    // Load .env without a prefix filter, but only into this Node process: the key goes to the log
+    // API and never into client code (Vite only exposes VITE_* variables to the page).
+    const env = loadEnv(mode, __dirname, "");
+    plugins.push(logApi({ root: __dirname, tmdbKey: env.TMDB_API_KEY?.trim() || undefined }));
+  }
   return {
-    plugins: [react(), tailwindcss(), logApi({ root: __dirname, tmdbKey: env.TMDB_API_KEY?.trim() || undefined })],
+    // GitHub Pages serves the site under /dvdshelf/; the deploy workflow sets BASE_PATH.
+    base: process.env.BASE_PATH || "/",
+    plugins,
     resolve: {
       alias: [
         { find: "@", replacement: path.resolve(__dirname, "./src") },

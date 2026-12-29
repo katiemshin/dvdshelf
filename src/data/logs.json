@@ -23,5 +23,33 @@
     "band": "#ba8241",
     "spineText": "#111115",
     "caseType": "double"
+  },
+  {
+    "id": "a05ff4b0-daf4-4591-a931-c05e7b992af1",
+    "tmdbId": 109445,
+    "mediaType": "movie",
+    "title": "Frozen",
+    "year": 2013,
+    "watchedDate": "2026-12-28",
+    "rating": 5,
+    "rewatch": true,
+    "note": "So good!",
+    "loggedAt": "2026-12-29T01:05:26.256Z",
+    "director": "Chris Buck, Jennifer Lee",
+    "runtime": 102,
+    "studio": "Walt Disney Animation Studios",
+    "overview": "Young princess Anna of Arendelle dreams about finding true love at her sister Elsa’s coronation. Fate takes her on a dangerous journey in an attempt to end the eternal winter that has fallen over the kingdom. She's accompanied by ice delivery man Kristoff, his reindeer Sven, and snowman Olaf. On an adventure where she will find out what friendship, courage, family, and true love really means.",
+    "poster": "/itAKcobTYGpYT8Phwjd8c9hleTo.jpg",
+    "genre": "Animation",
+    "tmdbGenres": [
+      "Animation",
+      "Family",
+      "Adventure",
+      "Fantasy"
+    ],
+    "spine": "#3f7da1",
+    "band": "#3d94d6",
+    "spineText": "#ffffff",
+    "caseType": "standard"
   }
 ]

@@ -2,6 +2,10 @@
 
 Everything I've watched on Letterboxd, as a shelf of DVD keep cases. Posters and metadata come from TMDB.
 
+**See it live: https://katiemshin.github.io/dvdshelf/**
+
+The live site rebuilds from `main` on every push (`.github/workflows/deploy.yml`). Logging films only works locally, under `yarn dev`.
+
 ## Run it
 
 ```sh
