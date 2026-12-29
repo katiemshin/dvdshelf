@@ -6,7 +6,7 @@ import { SORT_LABEL, sortMovies, type SortKey } from "@/lib/dvd";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Shelves } from "@/components/dvd/Shelves";
-import { FavoritesDisplay } from "@/components/dvd/FavoritesDisplay";
+import { MediaConsole } from "@/components/dvd/MediaConsole";
 import { useCaseViewer } from "@/components/dvd/CaseViewer";
 import { SiteFooter, SiteNav } from "@/components/dvd/SiteChrome";
 import { cn } from "@/lib/utils";
@@ -32,6 +32,8 @@ export default function Home() {
   const { openCase, pulledId, viewer } = useCaseViewer(movies);
 
   const favorites = useMemo(() => movies.filter((m) => m.favorite), [movies]);
+  // the TV's channels: the 12 latest watches, whatever the shelf is sorted or filtered by
+  const channels = useMemo(() => sortMovies(movies, "recent").slice(0, 12), [movies]);
   const stats = useMemo(() => {
     const rated = movies.filter((m) => m.rating !== null);
     const avg = rated.reduce((s, m) => s + (m.rating ?? 0), 0) / (rated.length || 1);
@@ -84,9 +86,7 @@ export default function Home() {
           </div>
         </header>
 
-        <FavoritesDisplay movies={favorites} onOpen={openCase} />
-
-        <div className="sticky top-0 z-20 -mx-4 mb-6 border-b border-white/10 bg-[#0D0D11]/85 px-4 py-4 backdrop-blur-xl sm:-mx-8 sm:px-8">
+        <div className="sticky top-0 z-20 -mx-4 mb-10 border-b border-white/10 bg-[#0D0D11]/85 px-4 py-4 backdrop-blur-xl sm:-mx-8 sm:px-8">
           <div className="flex flex-wrap items-center gap-3">
             <div className="relative w-full sm:w-72">
               <Search className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-white/40" size={16} />
@@ -134,6 +134,8 @@ export default function Home() {
             ))}
           </div>
         </div>
+
+        <MediaConsole favorites={favorites} channels={channels} total={movies.length} onOpen={openCase} />
 
         {visible.length ? (
           <Shelves movies={visible} onOpen={openCase} pulledId={pulledId} />

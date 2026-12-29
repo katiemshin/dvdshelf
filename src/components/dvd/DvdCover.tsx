@@ -7,10 +7,12 @@ interface Props {
   width: number;
   size?: "w185" | "w342" | "w500";
   testId?: string;
+  /** Hide the small built-in favourite badge (when the caller adds its own sticker). */
+  hideFavoriteBadge?: boolean;
 }
 
 /** Front of the keep case: poster cropped (object-cover) inside a glossy plastic sleeve. */
-export function DvdCover({ movie, width, size = "w342", testId }: Props) {
+export function DvdCover({ movie, width, size = "w342", testId, hideFavoriteBadge = false }: Props) {
   const s = caseStyle(movie);
   const height = Math.round((width * 184) / 130);
   return (
@@ -43,7 +45,7 @@ export function DvdCover({ movie, width, size = "w342", testId }: Props) {
       <span className="dvd-gloss-front pointer-events-none absolute inset-0 rounded-[5px]" />
       {/* hinge groove on the left */}
       <span className="pointer-events-none absolute inset-y-[3px] left-[3px] w-[2px] rounded bg-black/30" />
-      {movie.favorite && (
+      {movie.favorite && !hideFavoriteBadge && (
         <span
           className="absolute right-2 top-2 rotate-6 rounded-full bg-[#EF4444] px-2 py-0.5 font-mono text-[9px] font-bold uppercase tracking-wider text-white shadow-md ring-1 ring-white/60"
           data-testid="favorite-sticker"

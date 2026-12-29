@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "52d01286-c05e-44e1-a499-9a32846b9904",
+    "tmdbId": 1765072,
+    "mediaType": "movie",
+    "title": "You Can See Everything",
+    "year": 2026,
+    "watchedDate": "2026-12-27",
+    "rating": 4,
+    "rewatch": true,
+    "note": null,
+    "loggedAt": "2026-12-29T00:53:48.650Z",
+    "director": "Nathan Fielder, Lance Oppenheim",
+    "runtime": 175,
+    "studio": "Blow Out Productions",
+    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+    "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+    "genre": "Documentary",
+    "tmdbGenres": [
+      "Documentary"
+    ],
+    "spine": "#90745f",
+    "band": "#ba8241",
+    "spineText": "#111115",
+    "caseType": "double"
+  }
+]
