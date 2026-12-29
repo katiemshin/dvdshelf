@@ -1,5 +1,5 @@
 import { useMemo } from "react";
-import { movies } from "@/data/movies";
+import { useShelf } from "@/lib/shelf";
 import type { Movie } from "@/types/movie";
 import { Shelves } from "@/components/dvd/Shelves";
 import { useCaseViewer } from "@/components/dvd/CaseViewer";
@@ -18,7 +18,7 @@ interface MonthGroup {
  * Diary Watched Dates place a film in the month it was watched (once per diary entry).
  * Films with no diary entry are placed by the date they were logged — and labelled "logged", never "watched".
  */
-function buildTimeline() {
+function buildTimeline(movies: Movie[]) {
   const groups = new Map<string, MonthGroup>();
   const get = (iso: string) => {
     const key = iso.slice(0, 7);
@@ -42,9 +42,10 @@ function buildTimeline() {
 }
 
 export default function Timeline() {
+  const { movies } = useShelf();
   const { openCase, pulledId, viewer } = useCaseViewer(movies);
-  const years = useMemo(buildTimeline, []);
-  const diaryCount = useMemo(() => movies.reduce((n, m) => n + m.diaryDates.length, 0), []);
+  const years = useMemo(() => buildTimeline(movies), [movies]);
+  const diaryCount = useMemo(() => movies.reduce((n, m) => n + m.diaryDates.length, 0), [movies]);
 
   return (
     <div className="dvd-room min-h-screen text-[#F3F4F6]">

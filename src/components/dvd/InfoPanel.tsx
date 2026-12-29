@@ -3,7 +3,7 @@ import { Trash2, X } from "lucide-react";
 import { toast } from "sonner";
 import type { Movie } from "@/types/movie";
 import { apiDelete } from "@/lib/api";
-import { LOGS_KEY } from "@/lib/shelf";
+import { LOGS_KEY, canLog } from "@/lib/shelf";
 import { CASE_LABEL, formatDate, formatRuntime } from "@/lib/dvd";
 import { Stars } from "./Stars";
 
@@ -123,7 +123,7 @@ export function InfoPanel({ movie, onClose }: { movie: Movie; onClose?: () => vo
                 <span className="font-mono">{formatDate(l.watchedDate)}</span>
                 {l.rating !== null && <span className="text-[#b45309]">★ {l.rating}</span>}
                 {l.rewatch && <span className="text-[#047857]">rewatch</span>}
-                <button
+                {canLog && <button
                   type="button"
                   onClick={() => remove.mutate(l.id)}
                   disabled={remove.isPending}
@@ -132,7 +132,7 @@ export function InfoPanel({ movie, onClose }: { movie: Movie; onClose?: () => vo
                   data-testid={`case-info-remove-log-${l.id}`}
                 >
                   <Trash2 size={13} />
-                </button>
+                </button>}
               </li>
             ))}
           </ul>

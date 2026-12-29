@@ -1,9 +1,12 @@
 import { NavLink } from "react-router-dom";
 import { cn } from "@/lib/utils";
+import { canLog } from "@/lib/shelf";
 
 const LINKS = [
   { to: "/", label: "Shelf", testId: "nav-shelf" },
   { to: "/timeline", label: "Diary timeline", testId: "nav-timeline" },
+  // logging needs the local dev server, so the built site doesn't offer it
+  ...(canLog ? [{ to: "/log", label: "Log a film", testId: "nav-log" }] : []),
 ];
 
 export function SiteNav() {

@@ -13,7 +13,7 @@ export type Genre =
 
 export type CaseType = "slim" | "standard" | "double" | "boxset";
 
-import type { LogEntry } from "@/types/log";
+import type { LogEntry } from "./log.ts";
 
 export interface Movie {
   id: string;

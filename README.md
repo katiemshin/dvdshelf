@@ -13,6 +13,19 @@ yarn build
 
 You need Node 22.18 or newer (the data script runs TypeScript directly).
 
+## Log a film
+
+Run `yarn dev` and open **Log a film** (http://localhost:3000/log).
+
+- Search TMDB, or type a title and year in by hand.
+- Rate it from half a star to 5 stars, pick the date, mark it as a rewatch, and add a note if you like.
+
+If the film is already on the shelf, the log counts as another watch: the case gets a new diary date and your latest rating. Anything new gets a case of its own.
+
+Logs are saved to `src/data/logs.json`. Commit and push that file to put them on the live site.
+
+Logging only works under `yarn dev`, because the dev server holds the TMDB key and writes the file. The built site shows your logs but has no log form. TMDB search needs `TMDB_API_KEY` in `.env`. Without it you can still log a film by typing it in, and it gets a plain sleeve.
+
 ## Rebuild the data
 
 `src/data/movies.ts` is generated. To refresh it from a new Letterboxd export:

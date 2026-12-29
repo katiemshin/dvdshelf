@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
-import { movies } from "@/data/movies";
+import { useShelf } from "@/lib/shelf";
 import { GENRES, type Genre } from "@/types/movie";
 import { SORT_LABEL, sortMovies, type SortKey } from "@/lib/dvd";
 import { Input } from "@/components/ui/input";
@@ -28,9 +28,10 @@ export default function Home() {
   const [sort, setSort] = useState<SortKey>("recent");
   const [genre, setGenre] = useState<Genre | "All">("All");
   const [q, setQ] = useState("");
+  const { movies } = useShelf();
   const { openCase, pulledId, viewer } = useCaseViewer(movies);
 
-  const favorites = useMemo(() => movies.filter((m) => m.favorite), []);
+  const favorites = useMemo(() => movies.filter((m) => m.favorite), [movies]);
   const stats = useMemo(() => {
     const rated = movies.filter((m) => m.rating !== null);
     const avg = rated.reduce((s, m) => s + (m.rating ?? 0), 0) / (rated.length || 1);
@@ -40,13 +41,13 @@ export default function Home() {
       avg: avg.toFixed(2),
       rewatches: movies.filter((m) => m.watchCount > 1).length,
     };
-  }, []);
+  }, [movies]);
 
   const counts = useMemo(() => {
     const c: Record<string, number> = {};
     for (const m of movies) c[m.genre] = (c[m.genre] ?? 0) + 1;
     return c;
-  }, []);
+  }, [movies]);
 
   const visible = useMemo(() => {
     const needle = q.trim().toLowerCase();
@@ -59,7 +60,7 @@ export default function Home() {
           String(m.year) === needle),
     );
     return sortMovies(list, sort);
-  }, [q, genre, sort]);
+  }, [movies, q, genre, sort]);
 
   return (
     <div className="dvd-room min-h-screen text-[#F3F4F6]">

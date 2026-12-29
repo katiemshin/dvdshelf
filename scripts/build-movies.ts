@@ -160,7 +160,7 @@ export function readLetterboxd(dir: string): LetterboxdEntry[] {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-class Tmdb {
+export class Tmdb {
   key: string;
   refresh: boolean;
   requests = 0;
@@ -173,13 +173,16 @@ class Tmdb {
     this.refresh = refresh;
   }
 
-  /** GET a TMDB path, cached on disk by path + params (the key is never part of the cache name). */
-  async get<T>(path: string, params: Record<string, string | number | undefined> = {}): Promise<T> {
+  /**
+   * GET a TMDB path, cached on disk by path + params (the key is never part of the cache name).
+   * Pass useCache=false for interactive searches, which should be fresh and not pile up on disk.
+   */
+  async get<T>(path: string, params: Record<string, string | number | undefined> = {}, useCache = true): Promise<T> {
     const qs = new URLSearchParams();
     for (const [k, v] of Object.entries(params)) if (v !== undefined) qs.set(k, String(v));
     const id = `${path}?${qs}`;
     const file = join(CACHE, "tmdb", `${createHash("sha1").update(id).digest("hex")}.json`);
-    if (!this.refresh && existsSync(file)) {
+    if (useCache && !this.refresh && existsSync(file)) {
       this.cacheHits++;
       return JSON.parse(readFileSync(file, "utf8")).body as T;
     }
@@ -196,8 +199,10 @@ class Tmdb {
       });
       if (res.ok) {
         const body = (await res.json()) as T;
-        mkdirSync(dirname(file), { recursive: true });
-        writeFileSync(file, JSON.stringify({ id, body }));
+        if (useCache) {
+          mkdirSync(dirname(file), { recursive: true });
+          writeFileSync(file, JSON.stringify({ id, body }));
+        }
         return body;
       }
       if ((res.status === 429 || res.status >= 500) && attempt < 5) {
@@ -330,7 +335,7 @@ interface Named {
   name: string;
 }
 
-async function details(tmdb: Tmdb, mediaType: MediaType, id: number): Promise<TmdbDetails> {
+export async function details(tmdb: Tmdb, mediaType: MediaType, id: number): Promise<TmdbDetails> {
   if (mediaType === "movie") {
     const m = await tmdb.get<{
       runtime: number | null;
@@ -475,7 +480,7 @@ export function spineTextFor(spine: string | null): string {
   return contrast(L, luminance([17, 17, 21])) >= contrast(L, 1) ? INK_DARK : INK_LIGHT;
 }
 
-async function posterBytes(path: string, refresh: boolean): Promise<Buffer> {
+export async function posterBytes(path: string, refresh: boolean): Promise<Buffer> {
   const file = join(CACHE, "posters", path.replace(/^\//, ""));
   if (!refresh && existsSync(file)) return readFileSync(file);
   for (let attempt = 0; ; attempt++) {
@@ -690,7 +695,9 @@ async function main() {
   if (failures.length) console.log(`  Errors:${list(failures)}`);
 }
 
-if (import.meta.main) {
+// Run only when executed directly (`yarn data`), not when the dev server's log API imports it.
+const isMain = !!process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isMain) {
   main().catch((err) => {
     console.error(err instanceof Error ? err.message : err);
     process.exit(1);

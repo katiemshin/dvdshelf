@@ -1,8 +1,8 @@
-import type { CaseType, Genre } from "@/types/movie";
+import type { CaseType, Genre } from "./movie.ts";
 
 export type MediaType = "movie" | "tv";
 
-/** Mirrors backend models/logs.py TmdbResult. */
+/** A TMDB search hit, as returned by GET /api/search. */
 export interface TmdbResult {
   tmdbId: number;
   mediaType: MediaType;
@@ -12,30 +12,30 @@ export interface TmdbResult {
   overview: string | null;
 }
 
-/** Mirrors backend models/logs.py LogCreate. */
+/** Body of POST /api/logs. tmdbId is null for a film typed in by hand. */
 export interface LogCreate {
-  tmdbId: number;
+  tmdbId: number | null;
   mediaType: MediaType;
+  title: string;
+  year: number | null;
   watchedDate: string; // YYYY-MM-DD
-  rating: number | null;
+  rating: number | null; // 0.5–5 in half steps
   rewatch: boolean;
-  favorite: boolean;
   note: string | null;
 }
 
-/** Mirrors backend models/logs.py LogEntry. */
+/** One saved watch, stored in src/data/logs.json. */
 export interface LogEntry {
   id: string;
-  tmdbId: number;
+  tmdbId: number | null;
   mediaType: MediaType;
   title: string;
   year: number | null;
   watchedDate: string;
   rating: number | null;
   rewatch: boolean;
-  favorite: boolean;
   note: string | null;
-  loggedAt: string;
+  loggedAt: string; // ISO timestamp
   director: string | null;
   runtime: number | null;
   studio: string | null;
@@ -49,7 +49,8 @@ export interface LogEntry {
   caseType: CaseType;
 }
 
-/** Mirrors backend models/logs.py Today. */
-export interface Today {
+/** GET /api/status: whether TMDB search is available, and the local date. */
+export interface ApiStatus {
+  tmdb: boolean;
   today: string;
 }
